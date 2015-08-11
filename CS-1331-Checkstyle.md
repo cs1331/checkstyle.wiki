@@ -22,3 +22,20 @@ separated mainly to support the usual course policy of adopting javadoc
 conventions slightly later than the main body of checkstyle checks.
 [base checkstyle checks]: <../blob/master/src/main/resources/cs1331_javadoc.xml>
 [javadoc-specific checkstyle checks]: <../blob/master/src/main/resources/cs1331_javadoc.xml>
+
+To build the project, you will need the build tool [Maven][]. Maven is magical
+in several respects, but if you have never used it before then it will need to
+pull in a great deal of dependencies to build checkstyle. Unfortunately no
+other build tools are still supported by the main trunk of checkstyle
+development.
+[Maven]: <https://maven.apache.org/>
+
+Use the following Maven command:
+```sh
+mvn -Passembly -Dlinkcheck.skip=true package
+```
+The command-line parameters in the above command serve to slightly speed up the
+build process, which will take a great deal of time. The first time you use
+this command Maven will likely need to download numerous dependencies (along
+with extensions for itself). It’s recommended you do this somewhere where you
+have a fast internet connection and a cup of coffee already close at hand.
