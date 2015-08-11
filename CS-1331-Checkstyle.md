@@ -14,6 +14,7 @@ an `.xml` configuration file. For this project we bundle the latter
 configuration into the `.jar` file, so that students have only one file to keep
 track of (and a shorter command to type).
 
+## Configuration Files
 The specific configuration bundled into our distribution is, necessarily, a
 part of this project. Future changes to these configurations (including adding
 or removing checks) should be made to either the [base checkstyle checks][] or
@@ -23,6 +24,7 @@ conventions slightly later than the main body of checkstyle checks.
 [base checkstyle checks]: <../blob/master/src/main/resources/cs1331_javadoc.xml>
 [javadoc-specific checkstyle checks]: <../blob/master/src/main/resources/cs1331_javadoc.xml>
 
+## How to Build
 To build the project, you will need the build tool [Maven][]. Maven is magical
 in several respects, but if you have never used it before then it will need to
 pull in a great deal of dependencies to build checkstyle. Unfortunately no
